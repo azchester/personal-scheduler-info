@@ -59,8 +59,8 @@
     <section>
       <h2>Calendar reads</h2>
       <div>
-        <p>The app reads the calendar list so the owner can choose sources. It reads free/busy ranges and event times from selected calendars to avoid conflicts. With additional read-only permission, it retrieves event titles for the owner’s agenda. When titles are unavailable, the agenda shows “Busy.”</p>
-        <p>The app does not edit source events or send invitations.</p>
+        <p>The app reads the calendar list so the owner can choose sources. It reads free/busy ranges and event times from selected calendars to avoid conflicts. With the owner’s read-only permission, the app also retrieves event titles, descriptions, locations, attendee names and email addresses, invitation roles, RSVP responses and video meeting links from selected calendars. The owner can open an event to see the details Google shares. Events without a visible title appear as “Busy.”</p>
+        <p>The app does not edit source events or send invitations. Choosing a meeting link opens the meeting provider’s site, where that provider’s privacy policy applies.</p>
       </div>
     </section>
     <section>
@@ -74,7 +74,7 @@
       <h2>Storage and retention</h2>
       <div>
         <p>The owner’s private installation stores account and calendar selections, tasks, schedules, time zones, local working hours, busy intervals and sync records. It uses this information to replan even when the browser is closed. Google refresh credentials are encrypted in storage.</p>
-        <p>Source event titles are kept in a short-lived encrypted cache. Stale titles are hidden. Disconnecting clears the cache. While the worker is running, it removes cached entries older than seven days.</p>
+        <p>The app keeps source event titles and meeting details in a short-lived encrypted cache on the owner’s private installation. The browser requests meeting details only when the owner opens an event. The app hides stale calendar data. Disconnecting clears the cache. While the worker is running, it removes cached entries older than seven days.</p>
         <p>Encrypted backups can contain earlier records, including cached data. Backups remain until the owner removes them.</p>
       </div>
     </section>
@@ -82,7 +82,7 @@
       <h2>Use and sharing</h2>
       <div>
         <p>The app exchanges data with Google to provide the calendar features the owner enables. The scheduler does not send calendar data to advertising services, sell data or use it to train models. These public information pages do not receive calendar data.</p>
-        <p>If the owner connects an assistant, that client can read task summaries, scheduled task times and busy intervals, and add items to the Inbox. It does not receive Google event titles or account credentials. The owner can revoke the client’s access. The client’s own privacy practices apply to the information it receives.</p>
+        <p>If the owner connects an assistant, that client can read task summaries, scheduled task times and busy intervals, and add items to the Inbox. It does not receive source event titles, meeting details or Google account credentials. The owner can revoke the client’s access. The client’s own privacy practices apply to the information it receives.</p>
         <p>Personal Scheduler’s use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noreferrer">Google API Services User Data Policy</a>, including its <a href="https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes" rel="noreferrer">Limited Use requirements</a>.</p>
       </div>
     </section>
