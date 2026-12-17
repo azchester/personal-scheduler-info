@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy Policy · Personal Scheduler</title>
+  <style>
+    :root {color-scheme: light; --ink: #162838; --copy: #405463; --teal: #006753; --line: #dce6e4}
+    * {box-sizing: border-box}
+    body {margin: 0; background: #fff; color: var(--ink); font: 1.05rem/1.65 system-ui, sans-serif}
+    header, main, footer {width: min(91%, 58rem); margin: 0 auto}
+    a {color: var(--teal); text-underline-offset: .2em; text-decoration-thickness: 1px}
+    a:hover {text-decoration-thickness: 2px}
+    a:focus-visible {outline: 3px solid var(--teal); outline-offset: 4px; border-radius: 3px}
+    header {display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .1rem 1rem; border-bottom: 1px solid var(--line); padding: 1.1rem 0}
+    header a {display: inline-flex; min-height: 44px; align-items: center; text-decoration: none; color: var(--copy)}
+    .brand {font-size: 1.16rem; color: var(--ink); letter-spacing: -.035em; font-weight: 720; gap: .7rem}
+    .mark {display: grid; gap: 4px; width: 25px}
+    .mark i {height: 5px; border-radius: 2px; background: var(--teal)}
+    .mark i:nth-child(2) {margin-left: 7px; background: #24987e}
+    .mark i:last-child {margin-right: 5px}
+    nav {display: flex; gap: 1.45rem; font-size: .94rem; font-weight: 530}
+    nav a[aria-current], nav a:hover {color: var(--teal); text-decoration: underline; text-underline-offset: .39rem}
+    main {padding: clamp(2.2rem, 6vw, 4.7rem) 0 2rem}
+    h1, h2, p {margin: 0}
+    h1 {max-width: 24ch; font-size: clamp(2.15rem, 5vw, 3.4rem); font-weight: 680; line-height: 1.12; letter-spacing: -.047em; text-wrap: balance}
+    p {color: var(--copy); max-width: 65ch}
+    .lead {font-size: clamp(1.14rem, 2vw, 1.28rem); margin: 1.2rem 0 2.5rem; max-width: 60ch}
+    section {border-top: 1px solid var(--line); padding: 1.45rem 0; display: grid; grid-template-columns: 1fr 2.3fr; gap: 1.8rem}
+    h2 {font-size: 1.08rem; line-height: 1.45; letter-spacing: -.016em; color: var(--teal); font-weight: 660}
+    p + p {margin-top: .8rem}
+    footer {border-top: 1px solid var(--line); padding: 1.35rem 0 2rem; display: flex; gap: 1.6rem; font-size: .93rem}
+    footer a {display: inline-flex; align-items: center; min-height: 44px}
+    @media (max-width: 42rem) {
+      header,main,footer {width: calc(100% - 2.5rem)}
+      header {padding: .7rem 0}
+      nav {width: 100%}
+      section {grid-template-columns: 1fr; gap: .45rem}
+      p {overflow-wrap: anywhere}
+      .lead {margin-bottom: 2rem}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Personal Scheduler</a>
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></nav>
+  </header>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="lead">Personal Scheduler uses the owner’s task and calendar information to plan work, show an agenda and keep scheduled time up to date.</p>
+    <section>
+      <h2>Google identity</h2>
+      <div>
+        <p>Google provides a verified email address and a unique account identifier. Personal Scheduler uses these to recognize the owner and distinguish connected accounts. Linking a calendar account does not grant access to the app.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Calendar reads</h2>
+      <div>
+        <p>The app reads the calendar list so the owner can choose sources. It reads free/busy ranges and event times from selected calendars to avoid conflicts. With additional read-only permission, it retrieves event titles for the owner’s agenda. When titles are unavailable, the agenda shows “Busy.”</p>
+        <p>The app does not edit source events or send invitations.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Calendar publishing</h2>
+      <div>
+        <p>Only after the owner enables publishing can the app create a dedicated secondary Google calendar and manage its own task events there. It reads that calendar to detect changes. The owner can pause publishing or mask published task titles as “Busy.”</p>
+        <p>Anyone with sufficient access to that calendar through Google, including an administrator, may be able to see published details.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Storage and retention</h2>
+      <div>
+        <p>The owner’s private installation stores account and calendar selections, tasks, schedules, time zones, local working hours, busy intervals and sync records. It uses this information to replan even when the browser is closed. Google refresh credentials are encrypted in storage.</p>
+        <p>Source event titles are kept in a short-lived encrypted cache. Stale titles are hidden. Disconnecting clears the cache. While the worker is running, it removes cached entries older than seven days.</p>
+        <p>Encrypted backups can contain earlier records, including cached data. Backups remain until the owner removes them.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Use and sharing</h2>
+      <div>
+        <p>The app exchanges data with Google to provide the calendar features the owner enables. The scheduler does not send calendar data to advertising services, sell data or use it to train models. These public information pages do not receive calendar data.</p>
+        <p>Personal Scheduler’s use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noreferrer">Google API Services User Data Policy</a>, including its <a href="https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes" rel="noreferrer">Limited Use requirements</a>.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Control and deletion</h2>
+      <div>
+        <p>The owner can disconnect an account in Settings to remove its local refresh credential and pause publishing. The owner can also revoke access in Google Account settings. Disconnecting does not delete previously published events.</p>
+        <p>The owner controls deletion of stored records and encrypted backups on the private installation and can remove published events or the dedicated calendar through Google Calendar.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <div>
+        <p>For privacy questions, use the support email address shown on the Google OAuth consent screen.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+  </footer>
+</body>
+</html>
